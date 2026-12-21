@@ -1,0 +1,13 @@
+.git
+.github
+.venv
+.vscode
+**/__pycache__
+*.pyc
+*.db
+*.sqlite*
+.env*
+Dockerfile
+docker-compose.yml
+*.md
+*.pdf
